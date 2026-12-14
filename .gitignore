@@ -3,3 +3,4 @@ android
 dist
 www/vendor
 *.keystore
+www/index.html
